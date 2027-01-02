@@ -2,8 +2,8 @@ class Sudoify < Formula
   desc "Run your AI's list of commands yourself, each with its reason"
   homepage "https://github.com/Cy130rg/sudoify"
   # The sums are the ones in the release's signed SHA256SUMS. This one is the Mac's; Linux has its own below.
-  url "https://github.com/Cy130rg/sudoify/releases/download/v0.2.0/sudoify-v0.2.0-darwin-arm64.tar.gz"
-  sha256 "6aeb55f4f79160d70fa8f1631ac9b1022c3c1de26871d180d04f0cf5c8e4d052"
+  url "https://github.com/Cy130rg/sudoify/releases/download/v0.3.0/sudoify-v0.3.0-darwin-arm64.tar.gz"
+  sha256 "9b5d09c2c76689f22937fd559f3d259073d0f86408f54434b0c241fbd22f0d13"
   license "Apache-2.0"
 
   on_macos do
@@ -12,12 +12,12 @@ class Sudoify < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/Cy130rg/sudoify/releases/download/v0.2.0/sudoify-v0.2.0-linux-arm64.tar.gz"
-      sha256 "3656dd9464f819e65bf5dee82ad6cf64d159c4ee173223f091ea48332536742d"
+      url "https://github.com/Cy130rg/sudoify/releases/download/v0.3.0/sudoify-v0.3.0-linux-arm64.tar.gz"
+      sha256 "beb19c09c2a7957e768b278bed1ce8cd42b45713266b3e97015a9e17a0587a2b"
     end
     on_intel do
-      url "https://github.com/Cy130rg/sudoify/releases/download/v0.2.0/sudoify-v0.2.0-linux-amd64.tar.gz"
-      sha256 "3772b012323dcecd10fff35d4cdb1062f6bf851639fc07eb72cd1d667f0dd83f"
+      url "https://github.com/Cy130rg/sudoify/releases/download/v0.3.0/sudoify-v0.3.0-linux-amd64.tar.gz"
+      sha256 "bc41d7966579471b0ac6c89d10a0ff98532afd42cdf770f7e4ef4b115608de8b"
     end
   end
 

@@ -2,8 +2,8 @@ class Xs < Formula
   desc "Searchable, self-compressing archive of your AI coding sessions"
   homepage "https://github.com/Cy130rg/xs"
   # The sums are the ones in the release's signed SHA256SUMS. This one is the Mac's; Linux has its own below.
-  url "https://github.com/Cy130rg/xs/releases/download/v0.2.0/xs-v0.2.0-darwin-arm64.tar.gz"
-  sha256 "cbad5c305306569bbcf9da6774b0cc51522292d98e34256878d3a53d76c2cd19"
+  url "https://github.com/Cy130rg/xs/releases/download/v0.3.0/xs-v0.3.0-darwin-arm64.tar.gz"
+  sha256 "c17110a5722f6b3489496058b8d6e77c3ca5c4ee0c8bf9ecf9da1d0adf5d87b6"
   license "Apache-2.0"
 
   on_macos do
@@ -12,12 +12,12 @@ class Xs < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/Cy130rg/xs/releases/download/v0.2.0/xs-v0.2.0-linux-arm64.tar.gz"
-      sha256 "cd57477ac837f5088c82fed0909255a43551e257f5139811bb352287ad8ef8bd"
+      url "https://github.com/Cy130rg/xs/releases/download/v0.3.0/xs-v0.3.0-linux-arm64.tar.gz"
+      sha256 "6189b89fb937a5026da5ec7bc0839bf8bf01687382d8a64bab9b898940c14f0f"
     end
     on_intel do
-      url "https://github.com/Cy130rg/xs/releases/download/v0.2.0/xs-v0.2.0-linux-amd64.tar.gz"
-      sha256 "37550b02466fd69feb1ed32f303113419c2d1dc4d18479f8d8fd58698620100a"
+      url "https://github.com/Cy130rg/xs/releases/download/v0.3.0/xs-v0.3.0-linux-amd64.tar.gz"
+      sha256 "8acb773bd997337a6cebc057ee052585dea618136a355bd4a305f2b3e83ac730"
     end
   end
 
